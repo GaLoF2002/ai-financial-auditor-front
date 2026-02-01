@@ -16,7 +16,8 @@ Frontend application for the **AI Financial Auditor**, a system designed to auto
 
 This frontend acts as the secure entry point for the auditing pipeline. It handles file uploads, connects to the orchestration layer (n8n), and renders the AI analysis results.
 
-![Architecture Workflow](ARRASTRA_TU_FOTO_DE_N8N_AQUI)
+![Architecture Workflow](<img width="2021" height="1002" alt="image" src="https://github.com/user-attachments/assets/fa2a09ca-340a-4eba-88f3-a340f27ea9f8" />
+)
 
 ### The Tech Stack
 * **Frontend:** Next.js 14 (App Router), TypeScript, Tailwind CSS, Lucide React.
